@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karton Factory</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 14px; min-height: 100vh;
+    background: #eaf0f7; font-family: Arial, sans-serif; color: #17365d;
+  }
+  main { max-width: 520px; margin: 0 auto; }
+  header {
+    background: #17365d; color: white; text-align: center;
+    padding: 25px 16px; border-radius: 18px; margin-bottom: 18px;
+  }
+  h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: 1px; }
+  header p { margin: 0; color: #dceBfa; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .product {
+    background: white; border-radius: 15px; padding: 18px 12px;
+    text-align: center; box-shadow: 0 3px 10px #17365d12;
+  }
+  .symbol { font-size: 58px; line-height: 1.35; color: #17365d; min-height: 78px; }
+  .name { font-weight: 700; margin: 8px 0 12px; }
+  .price {
+    background: #17365d; color: white; border-radius: 7px;
+    padding: 10px; font-size: 19px; font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>KARTON FACTORY</h1>
+    <p>Mali oblici, velike ideje!</p>
+  </header>
+  <section class="grid">
+    <article class="product">
+      <div class="symbol">★</div>
+      <div class="name">Zvijezda</div>
+      <div class="price">1 KM</div>
+    </article>
+    <article class="product">
+      <div class="symbol">🎀</div>
+      <div class="name">Mašna</div>
+      <div class="price">1 KM</div>
+    </article>
+    <article class="product">
+      <div class="symbol">♥</div>
+      <div class="name">Srce</div>
+      <div class="price">1 KM</div>
+    </article>
+    <article class="product">
+      <div class="symbol">A</div>
+      <div class="name">Bilo koje slovo</div>
+      <div class="price">1 KM</div>
+    </article>
+  </section>
+</main>
+</body>
+</html>
